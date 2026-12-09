@@ -27,8 +27,8 @@ Projet de virtualisation réalisé dans le cadre de ma formation Administrateur 
 ### Configuration réseau
 | Hyperviseur | Adresse IP privée masquée |
 |---|---|
-| pve1-martial | 172.16.0.X |
-| pve2-martial | 172.16.0.X |
+| pve1-martial | 172.X.X.X |
+| pve2-martial | 172.X.X.X |
 Les adresses IP sont partiellement masquées pour des raisons de confidentialité.
 
 ### Vérification du fonctionnement
