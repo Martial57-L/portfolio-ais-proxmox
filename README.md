@@ -25,7 +25,7 @@ Projet de virtualisation réalisé dans le cadre de ma formation Administrateur 
 - Configuration des cartes réseau VirtIO sur le bridge vmbr3.
 
 ### Configuration réseau
-| Hyperviseur | Adresse IP privée |
+| Hyperviseur | Adresse IP privée masquée |
 |---|---|
 | pve1-martial | 172.16.0.X |
 | pve2-martial | 172.16.0.X |
